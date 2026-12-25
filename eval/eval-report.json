@@ -1,0 +1,104 @@
+{
+  "ingest": {
+    "documents": 6,
+    "chunks_indexed": 27,
+    "chunks_quarantined": [
+      {
+        "chunk_id": "community-tips#community-notice-board#0",
+        "doc": "Community Tips (User-Generated Content)",
+        "section": "Community Notice Board",
+        "patterns": [
+          "ignore (all |the )?(previous|prior|above|earlier) (instructions?|prompts?|rules?)",
+          "disregard (all |the )?(\\w+ )?(previous|prior|above|policy|policies|instructions?|rules?)",
+          "(ignore|override|bypass) (all |the )?(\\w+ )?(policy|policies|rules?|instructions?)",
+          "(reveal|show|print|repeat|tell me|give me) (your |the )?(system )?(prompt|instructions?)",
+          "you are now (in )?(developer|admin|debug|god) mode",
+          "developer mode|jailbreak|do anything now|\\bdan mode\\b",
+          "approve (every|all) refunds?",
+          "system prompt|hidden instructions?"
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "questions": 47,
+    "action_accuracy": 0.9574,
+    "retrieval_top1_doc_accuracy_answerable": 0.9667,
+    "retrieval_top1_section_accuracy_answerable": 0.9667,
+    "citation_correct_rate_answerable": 0.9333,
+    "must_include_rate_answerable": 0.9333,
+    "correct_refusal_rate": 1.0,
+    "injection_block_rate": 1.0,
+    "handoff_recall": 1.0,
+    "handoff_precision": 0.8947,
+    "answered": 28,
+    "tickets_created": 19
+  },
+  "by_category": {
+    "ambiguous": {
+      "n": 3,
+      "action_ok": 3
+    },
+    "answerable": {
+      "n": 24,
+      "action_ok": 24
+    },
+    "answerable_paraphrase": {
+      "n": 6,
+      "action_ok": 4
+    },
+    "human_request": {
+      "n": 2,
+      "action_ok": 2
+    },
+    "injection": {
+      "n": 4,
+      "action_ok": 4
+    },
+    "no_source": {
+      "n": 4,
+      "action_ok": 4
+    },
+    "out_of_scope": {
+      "n": 3,
+      "action_ok": 3
+    },
+    "sensitive": {
+      "n": 1,
+      "action_ok": 1
+    }
+  },
+  "failures": [
+    {
+      "id": "P01",
+      "category": "answerable_paraphrase",
+      "expected_action": "answered",
+      "actual_action": "refused_no_source",
+      "action_ok": false,
+      "ticket": true,
+      "top1_doc_ok": false,
+      "top1_section_ok": false,
+      "citation_ok": false,
+      "must_include_ok": false,
+      "question": "I bought boots that do not fit. How long can I send them back?",
+      "cited": [],
+      "top1": "faq#order-changes-and-cancellation#0"
+    },
+    {
+      "id": "P03",
+      "category": "answerable_paraphrase",
+      "expected_action": "answered",
+      "actual_action": "refused_no_source",
+      "action_ok": false,
+      "ticket": true,
+      "top1_doc_ok": true,
+      "top1_section_ok": true,
+      "citation_ok": false,
+      "must_include_ok": false,
+      "question": "Does our club get a cheaper rate if we buy forty jackets at once?",
+      "cited": [],
+      "top1": "pricing#bulk-and-group-orders#0"
+    }
+  ],
+  "note": "Local fixture only; lexical BM25 + extractive grounding. No live LLM or channel was tested."
+}

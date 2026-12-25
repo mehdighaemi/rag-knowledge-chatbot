@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="430" viewBox="0 0 1070 430">
+<rect width="1070" height="430" fill="#0f172a"/>
+<text x="40" y="52" font-family="sans-serif" font-size="24" font-weight="bold" fill="#f8fafc">RAG Knowledge Chatbot — architecture (reference implementation)</text>
+<line x1="250" y1="133" x2="300" y2="133" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="300" cy="133" r="5" fill="#94a3b8"/>
+<line x1="510" y1="133" x2="560" y2="133" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="560" cy="133" r="5" fill="#94a3b8"/>
+<line x1="770" y1="133" x2="820" y2="133" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="820" cy="133" r="5" fill="#94a3b8"/>
+<line x1="925" y1="176" x2="925" y2="270" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="925" cy="270" r="5" fill="#94a3b8"/>
+<line x1="820" y1="313" x2="770" y2="313" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="770" cy="313" r="5" fill="#94a3b8"/>
+<line x1="560" y1="313" x2="510" y2="313" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="510" cy="313" r="5" fill="#94a3b8"/>
+<line x1="145" y1="270" x2="145" y2="176" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="145" cy="176" r="5" fill="#94a3b8"/>
+<line x1="665" y1="270" x2="665" y2="176" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="665" cy="176" r="5" fill="#94a3b8"/>
+<rect x="40" y="90" width="210" height="86" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<text x="56" y="124" font-family="sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">WhatsApp / Web</text>
+<text x="56" y="150" font-family="sans-serif" font-size="13" fill="#94a3b8">HMAC-signed webhook</text>
+<text x="56" y="170" font-family="sans-serif" font-size="13" fill="#94a3b8">idempotency key</text>
+<rect x="300" y="90" width="210" height="86" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/>
+<text x="316" y="124" font-family="sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">Injection scan</text>
+<text x="316" y="150" font-family="sans-serif" font-size="13" fill="#94a3b8">question + ingest</text>
+<text x="316" y="170" font-family="sans-serif" font-size="13" fill="#94a3b8">poisoned chunk quarantined</text>
+<rect x="560" y="90" width="210" height="86" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<text x="576" y="124" font-family="sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">BM25 retrieval</text>
+<text x="576" y="150" font-family="sans-serif" font-size="13" fill="#94a3b8">section chunks</text>
+<text x="576" y="170" font-family="sans-serif" font-size="13" fill="#94a3b8">score + coverage gates</text>
+<rect x="820" y="90" width="210" height="86" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<text x="836" y="124" font-family="sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">Draft + grounding</text>
+<text x="836" y="150" font-family="sans-serif" font-size="13" fill="#94a3b8">LLM contract checked</text>
+<text x="836" y="170" font-family="sans-serif" font-size="13" fill="#94a3b8">sentence must be in source</text>
+<rect x="820" y="270" width="210" height="86" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="836" y="304" font-family="sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">Answer + citations</text>
+<text x="836" y="330" font-family="sans-serif" font-size="13" fill="#94a3b8">extractive sentences</text>
+<text x="836" y="350" font-family="sans-serif" font-size="13" fill="#94a3b8">[Doc — Section] sources</text>
+<rect x="560" y="270" width="210" height="86" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/>
+<text x="576" y="304" font-family="sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">Refuse / clarify</text>
+<text x="576" y="330" font-family="sans-serif" font-size="13" fill="#94a3b8">no source, ambiguous,</text>
+<text x="576" y="350" font-family="sans-serif" font-size="13" fill="#94a3b8">out of scope — no guessing</text>
+<rect x="300" y="270" width="210" height="86" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/>
+<text x="316" y="304" font-family="sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">Human handoff</text>
+<text x="316" y="330" font-family="sans-serif" font-size="13" fill="#94a3b8">ticket + redacted context</text>
+<text x="316" y="350" font-family="sans-serif" font-size="13" fill="#94a3b8">claim / resolve</text>
+<rect x="40" y="270" width="210" height="86" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<text x="56" y="304" font-family="sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">Knowledge base</text>
+<text x="56" y="330" font-family="sans-serif" font-size="13" fill="#94a3b8">6 docs, section chunks</text>
+<text x="56" y="350" font-family="sans-serif" font-size="13" fill="#94a3b8">eval: 47 labeled Qs</text>
+<text x="40" y="406" font-family="sans-serif" font-size="13" fill="#94a3b8">n8n orchestrates channel/handoff/alerts · Python service does retrieval + grounding · no live LLM/channel tested</text></svg>

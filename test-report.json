@@ -1,0 +1,44 @@
+{
+  "total": 61,
+  "passed": 61,
+  "failed": 0,
+  "per_suite": {
+    "unit": {
+      "run": 29,
+      "passed": 29,
+      "failed": 0,
+      "errors": 0
+    },
+    "integration": {
+      "run": 13,
+      "passed": 13,
+      "failed": 0,
+      "errors": 0
+    },
+    "failure": {
+      "run": 17,
+      "passed": 17,
+      "failed": 0,
+      "errors": 0
+    },
+    "load": {
+      "run": 2,
+      "passed": 2,
+      "failed": 0,
+      "errors": 0
+    }
+  },
+  "elapsed_s": 0.97,
+  "load": {
+    "questions": 300,
+    "concurrency": 20,
+    "errors": 0,
+    "req_per_s": 3492.4,
+    "p50_ms": 0.28,
+    "p95_ms": 0.44,
+    "tickets": 98,
+    "log_entries": 300
+  },
+  "python": "3.12.3",
+  "environment": "local mocks only (WhatsApp/web-widget/LLM shapes); not live-tested"
+}
