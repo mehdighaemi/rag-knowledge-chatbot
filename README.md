@@ -1,5 +1,9 @@
 # RAG Knowledge Chatbot — answers only from your documents, with citations
 
+![Cover](docs/cover.png)
+
+**Motion preview:** see this project's card on the [portfolio](https://mehdighaemi.github.io/#projects). Full narrated demo is being added.
+
 **Every customer message ends in exactly one explicit outcome** — answered
 from a cited source section, refused because the documents don't cover it,
 clarified because the question is ambiguous, handed to a human with context,
