@@ -2,7 +2,9 @@
 
 ![Cover](docs/cover.png)
 
-**Motion preview:** see this project's card on the [portfolio](https://mehdighaemi.github.io/#projects). Full narrated demo is being added.
+![Demo preview](docs/demo.gif)
+
+**▶ [Watch the RAG Knowledge Chatbot demo video](docs/demo.mp4)** · [Portfolio](https://mehdighaemi.github.io/#projects)
 
 **Every customer message ends in exactly one explicit outcome** — answered
 from a cited source section, refused because the documents don't cover it,
